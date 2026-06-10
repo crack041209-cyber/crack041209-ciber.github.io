@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lalo's Barber</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#111;
+            color:white;
+        }
+
+        header{
+            background:#000;
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            color:#d4af37;
+            font-size:40px;
+        }
+
+        nav{
+            margin-top:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+        }
+
+        .hero{
+            height:80vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1621605815971-fbc98d665033');
+            background-size:cover;
+            background-position:center;
+        }
+
+        .hero h2{
+            font-size:50px;
+            color:#d4af37;
+        }
+
+        .hero p{
+            margin-top:15px;
+            font-size:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:12px 25px;
+            background:#d4af37;
+            color:black;
+            text-decoration:none;
+            border-radius:5px;
+            font-weight:bold;
+        }
+
+        section{
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .servicios{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#222;
+            padding:20px;
+            width:250px;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#000;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lalo's Barber</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div>
+            <h2>Tu estilo, nuestra pasión</h2>
+            <p>Cortes modernos, clásicos y arreglo de barba.</p>
+            <a href="#contacto" class="btn">Reservar Cita</a>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <br>
+
+        <div class="servicios">
+            <div class="card">
+                <h3>Corte Clásico</h3>
+                <p>S/10</p>
+            </div>
+
+            <div class="card">
+                <h3>Corte Moderno</h3>
+                <p>S/15</p>
+            </div>
+
+            <div class="card">
+                <h3>Corte Premium</h3>
+                <p>S/20</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>📍 Iquitos, Perú</p>
+        <p>📞 +51 931 275 171</p>
+        <p>✉️ Crack041209@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Lalo's Barber - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
